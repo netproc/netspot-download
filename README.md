@@ -1,5 +1,9 @@
 # NetSpot 6.1.0.830 Download for Windows — Wi-Fi Survey
 
+![version](https://img.shields.io/badge/version-6.1.0.830-00C853) ![platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D4) ![installer](https://img.shields.io/badge/installer-36.4_MB-informational) ![SHA-256](https://img.shields.io/badge/SHA--256-published-00a86b)
+
+## Introduction
+
 NetSpot turns a floor plan into a coverage map. You import the plan, set its scale from two points of known distance, then walk the space and click once per measurement spot; each click records RSSI, SNR, noise, channel width and the access point in range, and the app interpolates a heatmap between the samples. Discovery mode is the faster half: it lists every nearby BSSID with security type, channel, band, maximum rate and a running signal history, which is usually enough to spot a channel that is oversubscribed or an AP that was left on defaults. Planning mode works from the plan alone, before anyone walks the site, and estimates coverage from wall materials. Projects export to CSV and PDF, and the free edition covers discovery plus a small survey while larger jobs need a licence.
 
 <p align="center">
@@ -15,14 +19,6 @@ NetSpot turns a floor plan into a coverage map. You import the plan, set its sca
 | **Architecture** | x64 |
 | **Platform** | Windows 10, Windows 11 |
 | **License** | Freemium |
-
-## Download
-
-| Package | Size | Link |
-|---|---|---|
-| **NetSpot 6.1.0.830** | 36.4 MB | [Download](https://cdn.netspotapp.com/download/Win/NetSpot.exe) |
-
-The link resolves to the distribution CDN for the current build, and the checksum file is published beside it so the download can be verified before installation.
 
 ## Works with
 
