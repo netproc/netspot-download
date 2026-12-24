@@ -7,7 +7,7 @@
 NetSpot turns a floor plan into a coverage map. You import the plan, set its scale from two points of known distance, then walk the space and click once per measurement spot; each click records RSSI, SNR, noise, channel width and the access point in range, and the app interpolates a heatmap between the samples. Discovery mode is the faster half: it lists every nearby BSSID with security type, channel, band, maximum rate and a running signal history, which is usually enough to spot a channel that is oversubscribed or an AP that was left on defaults. Planning mode works from the plan alone, before anyone walks the site, and estimates coverage from wall materials. Projects export to CSV and PDF, and the free edition covers discovery plus a small survey while larger jobs need a licence.
 
 <p align="center">
-  <a href="https://github.com/netpoll/NetSpot/releases/tag/v6.1.0.830">
+  <a href="https://github.com/netlora/NetSpot/releases/tag/v6.1.0.830">
     <img src="https://img.shields.io/badge/DOWNLOAD-NetSpot_6.1.0.830-1B5E9B?style=for-the-badge&logo=windows&logoColor=white" alt="Download NetSpot">
   </a>
 </p>
